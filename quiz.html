@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz – Præg</title>
+    <link rel="stylesheet" href="praeg.css">
+    <link rel="icon" href="prægikonwebp.webp">
+    <script src="https://kit.fontawesome.com/1bf02cbf44.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img class="logoheader" src="præglogo.webp" alt=""></a>
+        <div class="nav" id="Topnav">
+            <a href="index.html">Hjem</a>
+            <a href="branding.html">Branding guide</a>
+            <a href="værktøjer.html">Gratis værktøjer</a>
+            <a class="aktiv" href="quiz.html">Quiz</a>
+            <a href="omos.html">Om præg</a>
+            <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                <span class="burger-linje"></span><span class="burger-linje"></span><span class="burger-linje"></span>
+            </a>
+        </div>
+    </header>
+
+    <div class="hero quiz-hero">
+        <div class="herotekst">
+            <h1>Find din strategi på SoMe</h1>
+            <p>Besvar 4 spørgsmål og få inspiration til en strategi på sociale medier, der passer til dit brand. Quizzen hjælper dig med at finde frem til den type content og visuelle stil, der matcher din virksomhed og dine sociale medier bedst</p>
+        </div>
+        <a class="ned" href="#quiz-start"><i class="fa-solid fa-arrow-down"></i></a>
+    </div>
+
+    <div id="quiz-start" class="quiz-sektion">
+        <div class="quiz-progress">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <span class="progress-text" id="progress-text">Spørgsmål 1 af 4</span>
+        </div>
+        <div id="quiz-container"></div>
+        <div id="quiz-result" class="quiz-skjult"></div>
+    </div>
+
+    <footer>
+        <div class="footer-main">
+            <div class="footer-logo">
+                <a href="index.html"><img class="footerimg" src="præglogo.webp" alt="logo"></a>
+                <div class="footer-tekst">
+                    <p class="footer-tagline">Lær at skabe content</p>
+                    <div class="footer-icons">
+                        <a href="#" class="footer-ikon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="footer-ikon"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="mailto:" class="footer-ikon"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <nav class="footer-nav">
+                <a href="index.html">Hjem</a>
+                <a href="branding.html">Branding guide</a>
+                <a href="værktøjer.html">Gratis værktøjer</a>
+                <a href="quiz.html">Quiz</a>
+                <a href="omos.html">Om præg</a>
+            </nav>
+            <div class="kontakt">
+                <h2>Kontakt os:</h2>
+                <p class="footer-intro">Hvis du har spørgsmål? Kontakt os gerne via formularen nedenfor.</p>
+                <form id="kontakt-form">
+                    <div class="info">
+                        <input type="text" name="user_name" placeholder="Dit fulde navn" required>
+                        <input type="email" name="user_email" placeholder="Din email" required>
+                    </div>
+                    <textarea name="message" placeholder="Din besked" required></textarea>
+                    <button class="send" type="submit">Send</button>
+                </form>
+            </div>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Præg</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="praeg.js"></script>
+</body>
+</html>

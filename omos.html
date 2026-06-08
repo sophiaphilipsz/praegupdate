@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Om Præg - Præg</title>
+    <link rel="stylesheet" href="praeg.css">
+     <link rel="icon" href="prægikonwebp.webp">
+     <script src="https://kit.fontawesome.com/1bf02cbf44.js" crossorigin="anonymous"></script>
+</head>
+<body class="om">
+    <header>
+        <a href="index.html"><img class="logoheader" src="præglogo.webp" alt=""></a>
+        <div class="nav" id="Topnav">
+            <a href="index.html">Hjem</a>
+            <a href="branding.html">Branding guide</a>
+            <a href="værktøjer.html">Gratis værktøjer</a>
+            <a href="quiz.html">Quiz</a>
+            <a class="aktiv" href="omos.html">Om præg</a>
+            <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+         <span class="burger-linje"></span><span class="burger-linje"></span><span class="burger-linje"></span>
+        </a>
+        </div>
+    </header>
+    <div class="hero omos">
+        <div class="herotekst">
+            <h1>Hvem er Præg?</h1>
+            <p>Vi er et lille team af multimediedesignerstuderende, der brænder for kreativitet, branding og visuel identitet. Vi ønsker at give vores viden videre og hjælpe virksomheder med at sætte deres eget præg på tværs af platforme, skille sig ud og vokse med et brand, der føles autentisk.
+<br><br>
+Med Præg ønsker vi at gøre branding mere overskueligt og inspirere flere til at arbejde kreativt med deres visuelle udtryk på sociale medier.</p>
+        </div>
+        <img class="hvemimg" src="ompræg1.jpg" alt="">
+        <a class="ned" href="#moed"><i class="fa-solid fa-arrow-down"></i></a>
+    </div>
+    <section id="moed" class="moed">
+        <h2>Mød teamet</h2>
+        <div class="container">
+        <div class="perskort">
+            <img class="perskortimg" src="jasmin.png" alt="Jasmin">
+            <h3>Jasmin</h3>
+        </div>
+        <div class="perskort">
+            <img class="perskortimg" src="nanna.png" alt="Nanna">
+            <h3>Nanna</h3>
+        </div>
+        <div class="perskort">
+            <img class="perskortimg" src="sophia.png" alt="Sophia">
+            <h3>Sophia</h3>
+        </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-main">
+        <div class="footer-logo">
+            <a href="index.html"><img class="footerimg" src="præglogo.webp" alt="logo"></a>
+            <div class="footer-tekst">
+                <p class="footer-tagline">Lær at skabe content</p>
+                <div class="footer-icons">
+                    <a href="#" class="footer-ikon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="footer-ikon"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="mailto:" class="footer-ikon"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <nav class="footer-nav">
+            <a href="index.html">Hjem</a>
+            <a href="branding.html">Branding guide</a>
+            <a href="værktøjer.html">Gratis værktøjer</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="omos.html">Om præg</a>
+        </nav>
+        <div class="kontakt">
+            <h2>Kontakt os:</h2>
+            <p class="footer-intro">Hvis du har spørgsmål? Kontakt os gerne via formularen nedenfor.</p>
+              <form id="kontakt-form">
+       <div class="info">
+                <input
+            type="text"
+            name="user_name"
+            placeholder="Dit fulde navn"
+            required
+        >
+        <input
+            type="email"
+            name="user_email"
+            placeholder="Din email"
+            required
+        >
+        </div>
+        <textarea
+            name="message"
+            placeholder="Din besked"
+            required
+        ></textarea>
+        <button class="send" type="submit">Send</button>
+    </form>
+    </div>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Præg</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="praeg.js"></script>
+</body>
+</html>
